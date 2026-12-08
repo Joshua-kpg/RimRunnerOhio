@@ -4108,6 +4108,19 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "839a0321-b27b-4df4-b5e7-a703ac428c5f": {
+   "awayMp": "0d23171a-f11f-4089-84a5-106b10415df8",
+   "awayScore": 27,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "oh26-0650",
+   "homeMp": "c80a1320-5d64-4447-948f-a03f9fcf1fc4",
+   "homeScore": 45,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "8409fb73-d665-411d-9bc3-c8f9ba61f14a": {
    "awayMp": "6dfed1d1-53ed-412f-9043-e91bb7beb4f7",
    "awayScore": 90,
@@ -4771,6 +4784,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "93bb1325-7f2d-42f3-a83e-93bd9197efad": {
+   "awayMp": "40d985b3-7e94-40b4-acaf-6a5a969ba30d",
+   "awayScore": 36,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "oh26-0631",
+   "homeMp": "5dfa1915-1957-47bc-bdc9-3c38c36684f2",
+   "homeScore": 73,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "9420da53-f27b-41d5-81fb-fb64bf9c194c": {
    "awayMp": "dcee0bd8-8cc6-4f93-b3d4-e3be22c095e5",
