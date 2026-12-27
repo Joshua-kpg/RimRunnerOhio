@@ -1936,6 +1936,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "0dd52226-c532-4343-92a8-abd6b4402ddb": {
+   "awayMp": "5eef8602-1390-438d-b420-e1864b23c84a",
+   "awayScore": 31,
+   "date": "2026-12-26",
+   "forfeit": false,
+   "gameId": "oh26-2378",
+   "homeMp": "c9fda3b3-8850-4ec5-a6ab-28b6d19e9cf2",
+   "homeScore": 73,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "0e52f8e0-23e9-4f5c-85c8-4c5fcc184e32": {
    "awayMp": "133be6e4-5c42-4de1-80a5-afbf931cc31b",
    "awayScore": 69,
